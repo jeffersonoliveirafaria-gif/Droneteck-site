@@ -1,0 +1,30 @@
+/* Visual da capa inspirado no cartão DroneTeck */
+header{background:#0b1711;border-bottom:1px solid #263a27}
+.brand{display:inline-flex;align-items:center;gap:9px;color:#fff;letter-spacing:normal}
+.brand-mark{width:58px;height:42px;flex:none}
+.brand-text{font-family:"Arial Black","Segoe UI",Arial,sans-serif;font-size:clamp(1.55rem,3vw,2.15rem);font-weight:900;font-style:italic;line-height:1;letter-spacing:-.065em;text-transform:uppercase;white-space:nowrap}
+.brand .brand-text{color:#fff}
+.brand-text span{color:#93d52b}
+header .btn,.hero .btn{background:#a3e232;color:#101b0e;font-weight:800}
+header .btn:hover,.hero .btn:hover{background:#c3f45c}
+.hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 10% 90%,#193d21 0,transparent 48%),linear-gradient(120deg,#0b1711,#102318)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:#94d52b;clip-path:polygon(50.1% 0,50.7% 0,42.6% 100%,42% 100%)}
+.hero-grid{position:static;display:flex;align-items:center;min-height:clamp(480px,42vw,650px);padding:60px 0}
+.hero-copy{position:relative;z-index:2;width:49%;max-width:600px}
+.hero .eyebrow{color:#a3e232;letter-spacing:.12em;font-style:italic;font-size:clamp(.72rem,1.3vw,.9rem)}
+.hero h1{font-family:"Arial Black","Segoe UI",Arial,sans-serif;font-style:italic;font-weight:900;text-transform:uppercase;letter-spacing:-.055em;line-height:1.02;font-size:clamp(2.5rem,5.1vw,5.2rem);margin:18px 0 22px}
+.hero p{color:#e4eddf;line-height:1.55;max-width:35rem;font-size:clamp(1.02rem,1.65vw,1.3rem)}
+.hero .btn{border-radius:6px;padding:13px 22px}
+.hero-photo{position:absolute;inset:0 0 0 auto;width:58%;z-index:0;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%);margin:0}
+.hero-photo img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:57% center;border-radius:0;box-shadow:none}
+.hero-photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#102318b3 0%,transparent 28%),linear-gradient(0deg,#0b17114d,transparent 35%)}
+.hero-photo figcaption{position:absolute;z-index:1;bottom:12px;right:16px;margin:0;color:#fff;background:#0b171199;border-radius:4px;padding:3px 8px;font-size:.7rem}
+@media(max-width:760px){
+  .brand{gap:5px}.brand-mark{width:42px;height:32px}.brand-text{font-size:1.4rem}
+  .hero::before{display:none}
+  .hero-grid{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:34px 0 20px}
+  .hero-copy{width:100%;max-width:none}
+  .hero h1{font-size:clamp(2.3rem,10vw,4rem)}
+  .hero-photo{position:relative;inset:auto;width:100%;height:clamp(220px,58vw,390px);clip-path:none;border-radius:10px;border-top:3px solid #94d52b;margin:25px 0 0;overflow:hidden}
+  .hero-photo img{object-position:57% center}
+}
