@@ -23,7 +23,7 @@
 </main><footer><div class="wrap">DroneTeck © — Tecnologia para o Agro. Todos os direitos reservados.</div></footer>
 <script>
 // Preencha os contatos abaixo. WhatsApp: dígitos com 55 e DDD. Instagram: nome de usuário.
-const contato={whatsapp:"5562982123225",email:"drone.teckgyn@gmail.com",instagram:"@drone.teck",endereco:"Goiânia e Goiás"};
+const contato={whatsapp:"5562982123235",email:"drone.teckgyn@gmail.com",instagram:"@drone.teck",endereco:"Goiânia e Goiás"};
 const campos=[["WhatsApp","whatsapp"],["E-mail","email"],["Instagram","instagram"],["Endereço / área de atuação","endereco"]];
 campos.forEach(([label,key])=>{
  const box=document.createElement("div");box.className="detail";
@@ -32,7 +32,7 @@ campos.forEach(([label,key])=>{
  if(key==="whatsapp" && /^\d{10,15}$/.test(value))href="https://wa.me/"+value;
  if(key==="email" && value)href="mailto:"+value;
  if(key==="instagram" && value)href="https://www.instagram.com/"+value.replace(/^@/,"").replace(/[^a-zA-Z0-9._]/g,"")+"/";
- const content=document.createElement(href?"a":"span");content.textContent=value||"A preencher";
+ const content=document.createElement(href?"a":"span");content.textContent=key==="whatsapp"?"(62) 98212-3235":value||"A preencher";
  if(href){content.href=href;if(key!=="email"){content.target="_blank";content.rel="noopener noreferrer";}}
  box.append(content);document.getElementById("details").append(box);
  if(key==="whatsapp" && href)document.querySelectorAll(".whatsapp").forEach(a=>{a.href=href;a.target="_blank";a.rel="noopener noreferrer";});
